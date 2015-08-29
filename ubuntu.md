@@ -1,11 +1,11 @@
 Installing prerequisites
-========================
+------------------------
 ```
 sudo apt-get install ruby ruby-dev bluetooth bluez libbluetooth-dev
 ```
 
 Issues with permissions
-=======================
+-----------------------
 In order to use this gem with BlueZ, you need to have root privileges.  Either you will need to run your Ruby script with `sudo`, or you will need to assign the appropriate permissions via `setcap`.
 
 In order to use `setcap`, you first need to make sure it is installed:
